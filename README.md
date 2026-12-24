@@ -326,26 +326,25 @@ Important business insight: Members take shorter rides on average but generate m
 📁 Repository Structure
 
 cyclistic-bike-share-analysis/
-cyclistic-bike-share-analysis/
 │
-├── README.md
 ├── requirements.txt
+├── README.md
 ├── .gitignore
 │
+├── data/
+│   ├── extracted/
+│   │   ├── 202510-divvy-tripdata.csv
+│   │   ├── 202511-divvy-tripdata.csv
+│   │   └── ...
+│   └── processed/
+│
 ├── notebooks/
-│   └── cyclistic_analysis.ipynb
+│   └── cyclistic_analysis_annotated.ipynb
 │
 ├── visualizations/
-│   ├── average_ride_duration.png
-│   ├── rides_by_day.png
-│   ├── rides_by_hour.png
-│   └── monthly_rides.png
 │
-├── reports/
-│   └── final_report.pdf
-│
-└── data/
-    └── README.md
+└── reports/
+    └── final_report.pdf
 
 ---
 
