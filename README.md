@@ -137,6 +137,140 @@ The project includes four visualizations:
 
 1. Monthly Rides by Rider Type
 
+🚲 Cyclistic Bike-Share Analysis
+
+Google Data Analytics Case Study | Data Analytics Portfolio Project
+
+📌 Project Overview
+
+This project analyzes bike-share trip data to understand how annual members and casual riders use Cyclistic bikes differently.
+
+The goal is to identify usage patterns, understand customer behavior, and provide data-driven marketing recommendations to help convert casual riders into annual members.
+
+The analysis was conducted using Python and its data analysis and visualization libraries.
+
+---
+
+🎯 Business Task
+
+How do annual members and casual riders use Cyclistic bikes differently?
+
+The analysis focuses on answering the following questions:
+
+- Which rider category generates the most trips?
+- How do average and median ride durations differ?
+- Which days of the week have the highest ride activity?
+- What are the busiest hours of the day?
+- Which months experience the highest demand?
+- What marketing strategies could encourage casual riders to become annual members?
+
+---
+
+📂 Dataset
+
+The project uses historical Divvy bike-share trip data.
+
+Data source:
+"Divvy Trip Data – Official Data Archive" (https://divvy-tripdata.s3.amazonaws.com/index.html)
+
+The dataset includes information such as:
+
+- Ride ID
+- Bike type
+- Start and end timestamps
+- Start and end station details
+- Geographic coordinates
+- Rider category ("member" or "casual")
+
+The original CSV files are not included in this repository because of their size. Users can access the data through the official source above.
+
+---
+
+🛠️ Tools & Technologies
+
+Tool| Purpose
+Python| Data analysis and processing
+Pandas| Data cleaning and manipulation
+NumPy| Numerical operations
+Matplotlib| Data visualization
+Seaborn| Statistical visualization
+Jupyter Notebook| Interactive analysis
+Visual Studio Code| Development environment
+
+---
+
+🧹 Data Cleaning & Preparation
+
+The following steps were performed:
+
+1. Combined the monthly CSV files into one dataset.
+2. Inspected the dataset structure and data types.
+3. Checked for missing values.
+4. Calculated ride duration in minutes.
+5. Removed records with non-positive ride durations.
+6. Identified and removed 35 duplicate records.
+7. Created additional time-based columns:
+   - "day_of_week"
+   - "month"
+   - "start_hour"
+   - "ride_date"
+8. Reviewed missing station information and geographic coordinates.
+
+Missing station details and a small number of end-coordinate values were retained because they were not required for the main analysis.
+
+Final cleaned dataset: 6,386,033 rides.
+
+---
+
+📊 Key Findings
+
+1. Ride Distribution
+
+Rider Type| Total Rides| Percentage
+Casual| 2,268,009| 35.52%
+Member| 4,118,024| 64.48%
+Total| 6,386,033| 100%
+
+Annual members account for approximately 64.48% of all recorded rides.
+
+2. Ride Duration
+
+Rider Type| Average Duration| Median Duration
+Casual| 19.93 minutes| 10.67 minutes
+Member| 12.18 minutes| 8.47 minutes
+
+Casual riders tend to take longer trips than annual members.
+
+3. Day-of-Week Patterns
+
+- Member ride volume is strongest on weekdays, with Tuesday showing the highest activity.
+- Casual ride volume increases during weekends.
+- Saturday is the busiest day for casual riders in the supplied analysis.
+
+4. Hourly Usage Patterns
+
+- Both rider categories reach their highest hourly demand at approximately 5:00 PM (17:00).
+- Members also show a pronounced morning peak around 8:00 AM (08:00).
+- Casual demand rises during the afternoon and remains strong into the evening.
+
+5. Monthly Trends
+
+The monthly visualization indicates strong seasonal activity:
+
+- Casual rides reach their highest plotted level in July 2026.
+- Member rides reach their highest plotted level in August 2026.
+- Both groups show high activity during the summer period.
+
+Note: The supplied monthly chart displays November 2025 through November 2026. The exact reporting period should be verified against the original source files before treating this as a strictly defined 12-month analysis.
+
+---
+
+📈 Data Visualizations
+
+The project includes four visualizations:
+
+1. Monthly Rides by Rider Type
+
 "Monthly Rides" (visualizations/monthly_rides.png)
 
 Shows monthly ride volume for casual riders and annual members, highlighting seasonal demand and summer peaks.
@@ -195,7 +329,7 @@ cyclistic-bike-share-analysis/
 │
 ├── README.md
 ├── requirements.txt
-|
+├── .gitignore
 │
 ├── notebooks/
 │   └── cyclistic_analysis.ipynb
