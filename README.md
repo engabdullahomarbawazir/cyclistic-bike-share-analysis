@@ -326,6 +326,7 @@ Important business insight: Members take shorter rides on average but generate m
 📁 Repository Structure
 
 cyclistic-bike-share-analysis/
+cyclistic-bike-share-analysis/
 │
 ├── README.md
 ├── requirements.txt
@@ -352,7 +353,7 @@ cyclistic-bike-share-analysis/
 
 1. Clone the Repository
 
-git clone https://github.com/YOUR_USERNAME/cyclistic-bike-share-analysis.git
+git clone https://github.com/engabdullahomarbawazir/cyclistic-bike-share-analysis.git
 
 2. Navigate to the Project Directory
 
